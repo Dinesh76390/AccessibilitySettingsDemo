@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "Accessibility Settings Demo",
+    "slug": "accessibility-settings-demo",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "backgroundColor": "#F4F6FA"
+    },
+    "android": {
+      "package": "com.dinesh.accessibilitysettingsdemo"
+    },
+    "ios": {
+      "bundleIdentifier": "com.dinesh.accessibilitysettingsdemo"
+    }
+  }
+}
